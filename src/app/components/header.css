@@ -1,0 +1,16 @@
+.header {
+	background-color: yellow;
+}
+
+.header__menu {
+	display: flex;
+	justify-content: flex-end;
+	padding: 20px;
+}
+
+.header__menu-item {
+	margin-left: 20px;
+	cursor: pointer;
+	color: black;
+	font-weight: bold;
+}
