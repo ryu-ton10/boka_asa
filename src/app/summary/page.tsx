@@ -6,11 +6,9 @@ import './page.css';
 
 const bgStyle = {
   backgroundImage: `url(${bgImage.src})`,
-  backgroundSize: 'cover',
   backgroundPosition: 'center',
-  backgroundRepeat: 'repeat-y',
   width: '100vw',
-  height: '100vh',
+  height: 'auto'
 };
 
 export default function Home() {
@@ -44,6 +42,7 @@ export default function Home() {
         <div className='summary__conductor'>
           <h2>主催</h2>
           <h3>KayanoA</h3>
+          <img src={kayapen.src} alt="conductor" />
         </div>
       </div>
     </div>
