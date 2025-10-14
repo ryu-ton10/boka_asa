@@ -1,0 +1,16 @@
+.archive {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.archive__content {
+  padding-bottom: 100px;
+}
+
+.archive__content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
