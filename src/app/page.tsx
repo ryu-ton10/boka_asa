@@ -1,4 +1,7 @@
-import bgImage from '../../public/images/all.png';
+import bgImage from '../../public/images/background.png';
+import memberOne from '../../public/images/boka_asa_member_1.png';
+import memberTwo from '../../public/images/boka_asa_member_2.png';
+import logo from '../../public/images/logo.png';
 import { Header } from './components/header';
 import './page.css';
 
@@ -14,6 +17,21 @@ export default function Home() {
   return (
     <div className="main" style={bgStyle}>
       <Header />
+      <img
+        className='member-one'
+        src={memberOne.src}
+        alt="member one"
+      />
+      <img
+        className='logo'
+        src={logo.src}
+        alt="member one"
+      />
+      <img
+        className='member-two'
+        src={memberTwo.src}
+        alt="member two"
+      />
     </div>
   );
 }
