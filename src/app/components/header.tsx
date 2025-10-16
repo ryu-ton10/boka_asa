@@ -1,11 +1,19 @@
+'use client';
 import Link from 'next/link'
 import Image from 'next/image'
 import logo from '../../../public/images/logo.png';
 
-import React from 'react';
+import React, { useEffect } from 'react';
 import './header.css';
 
 export const Header = () => {
+	const [innerWidth, setInnerWidth] = React.useState(0);
+
+	useEffect(() => {
+	  const { innerWidth: width } = window
+		setInnerWidth(width);
+	}, [])
+
 	return (
 		<div className="header">
 			<div className="header__menu">
@@ -21,19 +29,48 @@ export const Header = () => {
 						</Link>
 					</div>
 				</div>
-				<div className='header__menu-list'>
-					<div className="header__menu-item">
-						<Link href={`/summary`}>ボカ朝とは？</Link>
+				{ isHamburgerStyle(innerWidth) ? 
+					<div>
+						<input type="checkbox" id="header__hamburger-toggle" hidden />
+
+						<label className="header__hamburger-menu-icon" htmlFor="header__hamburger-toggle">
+							<span></span>
+							<span></span>
+							<span></span>
+						</label>
+
+						<div className='header__hamburger-menu'>
+							<div className="header__hamburger-menu-item">
+								<Link href={`/summary`}><p>ボカ朝とは？</p></Link>
+							</div>
+							<div className="header__hamburger-menu-item">
+								<Link href={`/intro`}><p>メンバー</p></Link>
+							</div>
+							<div className="header__hamburger-menu-item">
+								<Link href={`/archives`}><p>アーカイブ</p></Link>
+							</div>
+							<div className="header__hamburger-menu-item"><p>ギャラリー</p></div>
+						</div>
 					</div>
-					<div className="header__menu-item">
-						<Link href={`/intro`}>メンバー</Link>
+				: 
+					<div className='header__menu-list'>
+						<div className="header__menu-item">
+							<Link href={`/summary`}><p>ボカ朝とは？</p></Link>
+						</div>
+						<div className="header__menu-item">
+							<Link href={`/intro`}><p>メンバー</p></Link>
+						</div>
+						<div className="header__menu-item">
+							<Link href={`/archives`}><p>アーカイブ</p></Link>
+						</div>
+						<div className="header__menu-item"><p>ギャラリー</p></div>
 					</div>
-					<div className="header__menu-item">
-						<Link href={`/archives`}>アーカイブ</Link>
-					</div>
-					<div className="header__menu-item">ギャラリー</div>
-				</div>
+				 }
 			</div>
 		</div>
-	);
+	)
+}
+
+const isHamburgerStyle = (innerWidth: number) => {
+	return innerWidth < 768;
 }
