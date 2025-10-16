@@ -1,8 +1,6 @@
 import bgImage from '../../../public/images/background.png';
 import kayapen from '../../../public/images/kayano_a.png';
 import logo from '../../../public/images/logo.png';
-import { Header } from './../components/header';
-import { Footer } from './../components/footer';
 import './page.css';
 
 const bgStyle = {
@@ -15,7 +13,6 @@ const bgStyle = {
 export default function Home() {
   return (
     <div style={bgStyle}>
-      <Header />
       <div className='summary'>
         <img
           className='summary__logo'
@@ -46,7 +43,6 @@ export default function Home() {
           <img src={kayapen.src} alt="conductor" />
         </div>
       </div>
-      <Footer />
     </div>
   );
 }

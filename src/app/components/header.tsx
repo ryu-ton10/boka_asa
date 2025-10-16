@@ -16,11 +16,13 @@ export const Header = () => {
 		} else {
 			setIsHamburgerStyle(false);
 		}
+		const menu = document.getElementById("header__menu");
+		menu!.style = 'opacity: 0';
 	}, [])
 
 	return (
 		<div className="header">
-			<div className="header__menu">
+			<div className="header__menu" id="header__menu">
 				<div className="header__menu-top">
 					<div className="header__menu-item">
 						<Link href={`/`}>
@@ -44,7 +46,10 @@ export const Header = () => {
 						</label>
 
 						<div className='header__hamburger-menu'>
-							<div className="header__hamburger-menu-item">
+							<div className="header__hamburger-menu-item" onClick={() => {
+								const toggle = document.getElementById("header__hamburger-toggle") as HTMLInputElement;
+								toggle.checked = false;
+							}}>
 								<Link href={`/summary`}><p>ボカ朝とは？</p></Link>
 							</div>
 							<div className="header__hamburger-menu-item">

@@ -1,34 +1,63 @@
 .main {
-	height: 100vh;
 	background-image: "./../public/images/all.png";
 }
 
-.member-one {
-	position: absolute;
-	width: 40%;
-	height: auto;
-	top: 100px;
-	left: 0;
-	z-index: 10;
+.main__images {
+	display: grid;
+	place-items: center;
 }
 
-.logo {
-	position: absolute;
-	width: 50%;
-	height: auto;
-	top: 0;
-	left: 0;
-	right: 0;
-	bottom: 0;
-	margin: auto;
-	z-index: 1;
+.member-one {
+	animation: fadeLeft;
+  animation-duration: 2s;
+  animation-fill-mode: forwards;
 }
 
 .member-two {
-	position: absolute;
-	width: 40%;
-	height: auto;
-	bottom: 0;
-	right: 0;
-	z-index: 10;
+	animation: fadeRight;
+  animation-duration: 2s;
+  animation-fill-mode: forwards;
+}
+
+@media (min-width: 280px) {
+	.main__images {
+		height: 100%;
+		align-items: center;
+	}
+	.logo {
+		width: 70%;
+	}
+  .member-one, .member-two {
+		width: 50%;
+		height: auto;
+	}
+}
+
+@media (min-width: 768px) {
+	.logo {
+		width: 50%;
+	}
+  .member-one, .member-two {
+		width: 40%;
+	}
+}
+
+@keyframes fadeLeft {
+  from {
+    opacity: 0;
+		transform: translateX(-100px);
+  } to {
+    opacity: 1;
+		transform: translateX(0);
+  }
+}
+
+@keyframes fadeRight {
+  from {
+    opacity: 0;
+		transform: translateX(100px);
+  } to {
+    opacity: 1;
+		transform: translateX(0);
+  }
 }

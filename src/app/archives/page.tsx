@@ -1,6 +1,4 @@
 import bgImage from '../../../public/images/background.png';
-import { Header } from './../components/header';
-import { Footer } from './../components/footer';
 import './page.css';
 
 const bgStyle = {
@@ -10,11 +8,9 @@ const bgStyle = {
   height: 'auto'
 };
 
-
 export default function Archives () {
   return (
     <div style={bgStyle}>
-      <Header />
       <div className='archive'>
         <div className='archive__content'>
           <h1>第1回</h1>
@@ -29,7 +25,6 @@ export default function Archives () {
           <iframe width="560" height="315" src="https://www.youtube.com/embed/Qh2U8gwMdBg?si=0LEmt-JrKtTSen8Z" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
         </div>
       </div>
-      <Footer />
     </div>
   );
 }
