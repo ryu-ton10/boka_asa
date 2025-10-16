@@ -7,11 +7,15 @@ import React, { useEffect } from 'react';
 import './header.css';
 
 export const Header = () => {
-	const [innerWidth, setInnerWidth] = React.useState(0);
+	const [isHamburgerStyle, setIsHamburgerStyle] = React.useState(false);
 
 	useEffect(() => {
 	  const { innerWidth: width } = window
-		setInnerWidth(width);
+		if ( innerWidth < 768 ) {
+			setIsHamburgerStyle(true);
+		} else {
+			setIsHamburgerStyle(false);
+		}
 	}, [])
 
 	return (
@@ -29,7 +33,7 @@ export const Header = () => {
 						</Link>
 					</div>
 				</div>
-				{ isHamburgerStyle(innerWidth) ? 
+				{ isHamburgerStyle ? 
 					<div>
 						<input type="checkbox" id="header__hamburger-toggle" hidden />
 
