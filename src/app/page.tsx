@@ -3,6 +3,7 @@ import memberOne from '../../public/images/boka_asa_member_1.png';
 import memberTwo from '../../public/images/boka_asa_member_2.png';
 import logo from '../../public/images/logo.png';
 import { Header } from './components/header';
+import { Footer } from './components/footer';
 import './page.css';
 
 const bgStyle = {
@@ -32,6 +33,7 @@ export default function Home() {
         src={memberTwo.src}
         alt="member two"
       />
+      <Footer />
     </div>
   );
 }

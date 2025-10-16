@@ -8,6 +8,7 @@ import shinoIntro from '../../../public/images/shino_intro.png';
 import soniaIntro from '../../../public/images/sonia_intro.png';
 import tontoIntro from '../../../public/images/tonto_intro.png';
 import { Header } from './../components/header';
+import { Footer } from './../components/footer';
 import './page.css';
 
 const bgStyle = {
@@ -63,6 +64,7 @@ export default function Home() {
           alt="intro"
         />
       </div>
+      <Footer />
     </div>
   );
 }
