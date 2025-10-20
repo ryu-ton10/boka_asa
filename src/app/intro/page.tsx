@@ -25,7 +25,7 @@ const bgStyle = {
   backgroundImage: `url(${bgImage.src})`,
   backgroundPosition: 'center',
   width: '100vw',
-  height: '100vh'
+  height: 'auto'
 };
 const iconNormalStyle = {
   opacity: 0.5,
