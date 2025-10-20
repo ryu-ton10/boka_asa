@@ -54,7 +54,6 @@ export default function Home() {
           {isHoveredKayanoA ? (
             <Image
               style={iconHoveredStyle}
-              priority={false}
               width={150}
               height={150}
               src="https://d292ziq7olgvdp.cloudfront.net/kayano_hovered.png"
@@ -63,7 +62,6 @@ export default function Home() {
           ) : (
             <Image
               style={iconNormalStyle}
-              priority={false}
               width={150}
               height={150}
               src="https://d292ziq7olgvdp.cloudfront.net/kayano_normal.png"
@@ -79,7 +77,6 @@ export default function Home() {
           {isHoveredOgami ? (
             <Image
               style={iconHoveredStyle}
-              priority={false}
               width={150}
               height={150}
               src="https://d292ziq7olgvdp.cloudfront.net/ogami_hovered.png"
@@ -88,7 +85,6 @@ export default function Home() {
           ) : (
             <Image
               style={iconNormalStyle}
-              priority={false}
               width={150}
               height={150}
               src="https://d292ziq7olgvdp.cloudfront.net/ogami_normal.png"
@@ -104,7 +100,6 @@ export default function Home() {
           {isHoveredMoja ? (
             <Image
               style={iconHoveredStyle}
-              priority={false}
               width={150}
               height={150}
               src="https://d292ziq7olgvdp.cloudfront.net/moja_hovered.png"
@@ -113,7 +108,6 @@ export default function Home() {
           ) : (
             <Image
               style={iconNormalStyle}
-              priority={false}
               width={150}
               height={150}
               src="https://d292ziq7olgvdp.cloudfront.net/moja_normal.png"
@@ -129,7 +123,6 @@ export default function Home() {
           {isHoveredTonto ? (
             <Image
               style={iconHoveredStyle}
-              priority={false}
               width={150}
               height={150}
               src="https://d292ziq7olgvdp.cloudfront.net/tonto_hovered.png"
@@ -138,7 +131,6 @@ export default function Home() {
           ) : (
             <Image
               style={iconNormalStyle}
-              priority={false}
               width={150}
               height={150}
               src="https://d292ziq7olgvdp.cloudfront.net/tonto_normal.png"
@@ -154,7 +146,6 @@ export default function Home() {
           {isHoveredMocha ? (
             <Image
               style={iconHoveredStyle}
-              priority={false}
               width={150}
               height={150}
               src="https://d292ziq7olgvdp.cloudfront.net/mocha_hovered.png"
@@ -163,7 +154,6 @@ export default function Home() {
           ) : (
             <Image
               style={iconNormalStyle}
-              priority={false}
               width={150}
               height={150}
               src="https://d292ziq7olgvdp.cloudfront.net/mocha_normal.png"
@@ -179,7 +169,6 @@ export default function Home() {
           {isHoveredShino ? (
             <Image
               style={iconHoveredStyle}
-              priority={false}
               width={150}
               height={150}
               src="https://d292ziq7olgvdp.cloudfront.net/shino_hovered.png"
@@ -188,7 +177,6 @@ export default function Home() {
           ) : (
             <Image
               style={iconNormalStyle}
-              priority={false}
               width={150}
               height={150}
               src="https://d292ziq7olgvdp.cloudfront.net/shino_normal.png"
@@ -204,7 +192,6 @@ export default function Home() {
           {isHoveredSonia ? (
             <Image
               style={iconHoveredStyle}
-              priority={false}
               width={150}
               height={150}
               src="https://d292ziq7olgvdp.cloudfront.net/sonia_hovered.png"
@@ -213,7 +200,6 @@ export default function Home() {
           ) : (
             <Image
               style={iconNormalStyle}
-              priority={false}
               width={150}
               height={150}
               src="https://d292ziq7olgvdp.cloudfront.net/sonia_normal.png"
@@ -229,7 +215,6 @@ export default function Home() {
           {isHoveredMitoi ? (
             <Image
               style={iconHoveredStyle}
-              priority={false}
               width={150}
               height={150}
               src="https://d292ziq7olgvdp.cloudfront.net/mitoi_hovered.png"
@@ -238,7 +223,6 @@ export default function Home() {
           ) : (
             <Image
               style={iconNormalStyle}
-              priority={false}
               width={150}
               height={150}
               src="https://d292ziq7olgvdp.cloudfront.net/mitoi_normal.png"
@@ -251,7 +235,6 @@ export default function Home() {
         {selectedIcon === 'kayanoA' &&
           <div className='intro__detail-content'>
             <Image
-              priority={false}
               width={1000}
               height={1000}
               src="https://d292ziq7olgvdp.cloudfront.net/kayano_hovered.png"
@@ -277,7 +260,6 @@ export default function Home() {
         {selectedIcon === 'ogami' &&
           <div className='intro__detail-content'>
             <Image
-              priority={false}
               width={1000}
               height={1000}
               src="https://d292ziq7olgvdp.cloudfront.net/ogami_hovered.png"
@@ -303,7 +285,6 @@ export default function Home() {
         {selectedIcon === 'moja' &&
           <div className='intro__detail-content'>
             <Image
-              priority={false}
               width={1000}
               height={1000}
               src="https://d292ziq7olgvdp.cloudfront.net/moja_hovered.png"
@@ -329,7 +310,6 @@ export default function Home() {
         {selectedIcon === 'tonto' &&
           <div className='intro__detail-content'>
             <Image
-              priority={false}
               width={1000}
               height={1000}
               src="https://d292ziq7olgvdp.cloudfront.net/tonto_hovered.png"
@@ -355,7 +335,6 @@ export default function Home() {
         {selectedIcon === 'mocha' &&
           <div className='intro__detail-content'>
             <Image
-              priority={false}
               width={1000}
               height={1000}
               src="https://d292ziq7olgvdp.cloudfront.net/mocha_hovered.png"
@@ -381,7 +360,6 @@ export default function Home() {
         {selectedIcon === 'shino' &&
           <div className='intro__detail-content'>
             <Image
-              priority={false}
               width={1000}
               height={1000}
               src="https://d292ziq7olgvdp.cloudfront.net/shino_hovered.png"
@@ -407,7 +385,6 @@ export default function Home() {
         {selectedIcon === 'sonia' &&
           <div className='intro__detail-content'>
             <Image
-              priority={false}
               width={1000}
               height={1000}
               src="https://d292ziq7olgvdp.cloudfront.net/sonia_hovered.png"
@@ -433,7 +410,6 @@ export default function Home() {
         {selectedIcon === 'mitoi' &&
           <div className='intro__detail-content'>
             <Image
-              priority={false}
               width={1000}
               height={1000}
               src="https://d292ziq7olgvdp.cloudfront.net/mitoi_hovered.png"
