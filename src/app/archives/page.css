@@ -5,12 +5,70 @@
   padding: 20px;
 }
 
+.archive__list {
+  display: grid;
+}
+
+.archive__list-button {
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  border: 0.3rem solid white;
+  border-radius: 5px;
+  background-color: orange;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.archive__list-button:hover {
+  background-color: white;
+  color: orange;
+  border: 0.3rem solid orange;
+}
+
 .archive__content {
   padding-bottom: 100px;
 }
 
-.archive__content h1 {
+.archive__content-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.archive__content-item h1 {
   font-size: 3rem;
   margin-bottom: 20px;
   text-align: center;
+}
+
+.archive__content-item p {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+@media (min-width: 280px) {
+  .archive__list {
+    padding: 50px 0;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 50px;
+  }
+  .archive__content-item iframe {
+    width: 100%;
+    height: auto;
+  }
+  .archive__content-item p {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .archive__list {
+    padding: 50px 0;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+    gap: 50px;
+  }
 }
