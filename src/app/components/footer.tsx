@@ -6,13 +6,13 @@ export const Footer = () => {
     <div className='footer'>
       <section>
         <p>©︎2025</p>
-        <a
+        <Link
           href="https://twitter.com/27ma4_ton10_v1"
           target="_blank"
           rel="noopener noreferrer"
         >
           <p>@27ma4_ton10_v1</p>
-        </a>
+        </Link>
       </section>
     </div>
 	)

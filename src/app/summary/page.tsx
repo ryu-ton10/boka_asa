@@ -1,15 +1,8 @@
 import Image from 'next/image';
-import bgImage from '../../../public/images/background.png';
-import logo from '../../../public/images/logo.png';
-import summaryAtm from '../../../public/images/summary_atm.png';
-import summaryExampleOne from '../../../public/images/example_1.png';
-import summaryExampleTwo from '../../../public/images/example_2.png';
-import summaryExampleThree from '../../../public/images/example_3.png';
-import kayano from '../../../public/images/kayano_a_master.png';
 import './page.css';
 
 const bgStyle = {
-  backgroundImage: `url(${bgImage.src})`,
+  backgroundImage: `url(https://d292ziq7olgvdp.cloudfront.net/background.png)`,
   backgroundPosition: 'center',
   width: '100vw',
   height: 'auto'
@@ -21,7 +14,7 @@ export default function Home() {
       <div className='summary'>
         <Image
           className='summary__logo'
-          src={logo.src}
+          src="https://d292ziq7olgvdp.cloudfront.net/logo.png"
           alt="summary logo"
           width={1298}
           height={468}
@@ -32,26 +25,26 @@ export default function Home() {
         </div>
         <Image
           className='summary__atm'
-          src={summaryAtm.src}
+          src="https://d292ziq7olgvdp.cloudfront.net/summary_atm.png"
           alt="summary atm"
           width={1280}
           height={720}
         />
         <div className='summary__examples'>
           <Image
-            src={summaryExampleOne.src}
+            src="https://d292ziq7olgvdp.cloudfront.net/example_1.png"
             alt="summary example one"
             width={1280}
             height={720}
           />
           <Image
-            src={summaryExampleTwo.src}
+            src="https://d292ziq7olgvdp.cloudfront.net/example_2.png"
             alt="summary example two"
             width={1280}
             height={720}
           />
           <Image
-            src={summaryExampleThree.src}
+            src="https://d292ziq7olgvdp.cloudfront.net/example_3.png"
             alt="summary example two"
             width={1280}
             height={720}
@@ -59,7 +52,7 @@ export default function Home() {
         </div>
         <div className='summary__conductor'>
           <Image
-            src={kayano.src}
+            src="https://d292ziq7olgvdp.cloudfront.net/kayano_a_master.png"
             alt="conductor"
             width={1280}
             height={720}

@@ -1,10 +1,9 @@
 'use client';
 import React, { useState } from 'react';
-import bgImage from '../../../public/images/background.png';
 import './page.css';
 
 const bgStyle = {
-  backgroundImage: `url(${bgImage.src})`,
+  backgroundImage: `url(https://d292ziq7olgvdp.cloudfront.net/background.png)`,
   backgroundPosition: 'center',
   width: '100vw',
   height: 'auto'

@@ -1,28 +1,10 @@
 'use client';
 import Image from 'next/image';
 import React, { useState } from 'react';
-import bgImage from '../../../public/images/background.png';
-import kayanoNormal from '../../../public/images/kayano_normal.png';
-import kayanoHovered from '../../../public/images/kayano_hovered.png';
-import ogamiNormal from '../../../public/images/ogami_normal.png';
-import ogamiHovered from '../../../public/images/ogami_hovered.png';
-import mojaNormal from '../../../public/images/moja_normal.png';
-import mojaHovered from '../../../public/images/moja_hovered.png';
-import tontoNormal from '../../../public/images/tonto_normal.png';
-import tontoHovered from '../../../public/images/tonto_hovered.png';
-import mochaNormal from '../../../public/images/mocha_normal.png';
-import mochaHovered from '../../../public/images/mocha_hovered.png';
-import shinoNormal from '../../../public/images/shino_normal.png';
-import shinoHovered from '../../../public/images/shino_hovered.png';
-import soniaNormal from '../../../public/images/sonia_normal.png';
-import soniaHovered from '../../../public/images/sonia_hovered.png';
-import mitoiNormal from '../../../public/images/mitoi_normal.png';
-import mitoiHovered from '../../../public/images/mitoi_hovered.png';
-import xLogo from '../../../public/images/x_logo.png';
 import './page.css';
 
 const bgStyle = {
-  backgroundImage: `url(${bgImage.src})`,
+  backgroundImage: `url(https://d292ziq7olgvdp.cloudfront.net/background.png)`,
   backgroundPosition: 'center',
   width: '100vw',
   height: 'auto'
@@ -75,7 +57,7 @@ export default function Home() {
               priority={false}
               width={150}
               height={150}
-              src={kayanoHovered.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/kayano_hovered.png"
               alt="kayanoa"
             />
           ) : (
@@ -84,7 +66,7 @@ export default function Home() {
               priority={false}
               width={150}
               height={150}
-              src={kayanoNormal.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/kayano_normal.png"
               alt="kayanoa"
             />
           )}
@@ -100,7 +82,7 @@ export default function Home() {
               priority={false}
               width={150}
               height={150}
-              src={ogamiHovered.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/ogami_hovered.png"
               alt="ogami"
             />
           ) : (
@@ -109,7 +91,7 @@ export default function Home() {
               priority={false}
               width={150}
               height={150}
-              src={ogamiNormal.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/ogami_normal.png"
               alt="ogami"
             />
           )}
@@ -125,7 +107,7 @@ export default function Home() {
               priority={false}
               width={150}
               height={150}
-              src={mojaHovered.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/moja_hovered.png"
               alt="moja"
             />
           ) : (
@@ -134,7 +116,7 @@ export default function Home() {
               priority={false}
               width={150}
               height={150}
-              src={mojaNormal.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/moja_normal.png"
               alt="moja"
             />
           )}
@@ -150,7 +132,7 @@ export default function Home() {
               priority={false}
               width={150}
               height={150}
-              src={tontoHovered.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/tonto_hovered.png"
               alt="tonto"
             />
           ) : (
@@ -159,7 +141,7 @@ export default function Home() {
               priority={false}
               width={150}
               height={150}
-              src={tontoNormal.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/tonto_normal.png"
               alt="tonto"
             />
           )}
@@ -175,7 +157,7 @@ export default function Home() {
               priority={false}
               width={150}
               height={150}
-              src={mochaHovered.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/mocha_hovered.png"
               alt="mocha"
             />
           ) : (
@@ -184,7 +166,7 @@ export default function Home() {
               priority={false}
               width={150}
               height={150}
-              src={mochaNormal.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/mocha_normal.png"
               alt="mocha"
             />
           )}
@@ -200,7 +182,7 @@ export default function Home() {
               priority={false}
               width={150}
               height={150}
-              src={shinoHovered.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/shino_hovered.png"
               alt="shino"
             />
           ) : (
@@ -209,7 +191,7 @@ export default function Home() {
               priority={false}
               width={150}
               height={150}
-              src={shinoNormal.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/shino_normal.png"
               alt="shino"
             />
           )}
@@ -225,7 +207,7 @@ export default function Home() {
               priority={false}
               width={150}
               height={150}
-              src={soniaHovered.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/sonia_hovered.png"
               alt="sonia"
             />
           ) : (
@@ -234,7 +216,7 @@ export default function Home() {
               priority={false}
               width={150}
               height={150}
-              src={soniaNormal.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/sonia_normal.png"
               alt="sonia"
             />
           )}
@@ -250,7 +232,7 @@ export default function Home() {
               priority={false}
               width={150}
               height={150}
-              src={mitoiHovered.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/mitoi_hovered.png"
               alt="mitoi"
             />
           ) : (
@@ -259,7 +241,7 @@ export default function Home() {
               priority={false}
               width={150}
               height={150}
-              src={mitoiNormal.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/mitoi_normal.png"
               alt="mitoi"
             />
           )}
@@ -272,7 +254,7 @@ export default function Home() {
               priority={false}
               width={1000}
               height={1000}
-              src={kayanoHovered.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/kayano_hovered.png"
               alt="kayanoa intro"
             />
             <div className='intro__detail-content-name'>
@@ -286,7 +268,7 @@ export default function Home() {
                   width={40}
                   height={40}
                   alt="x logo"
-                  src={xLogo.src}
+                  src="https://d292ziq7olgvdp.cloudfront.net/x_logo.png"
                 />
               </a>
             </div>
@@ -298,7 +280,7 @@ export default function Home() {
               priority={false}
               width={1000}
               height={1000}
-              src={ogamiHovered.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/ogami_hovered.png"
               alt="ogami intro"
             />
             <div className='intro__detail-content-name'>
@@ -312,7 +294,7 @@ export default function Home() {
                   width={40}
                   height={40}
                   alt="x logo"
-                  src={xLogo.src}
+                  src="https://d292ziq7olgvdp.cloudfront.net/x_logo.png"
                 />
               </a>
             </div>
@@ -324,7 +306,7 @@ export default function Home() {
               priority={false}
               width={1000}
               height={1000}
-              src={mojaHovered.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/moja_hovered.png"
               alt="moja intro"
             />
             <div className='intro__detail-content-name'>
@@ -338,7 +320,7 @@ export default function Home() {
                   width={40}
                   height={40}
                   alt="x logo"
-                  src={xLogo.src}
+                  src="https://d292ziq7olgvdp.cloudfront.net/x_logo.png"
                 />
               </a>
             </div>
@@ -350,7 +332,7 @@ export default function Home() {
               priority={false}
               width={1000}
               height={1000}
-              src={tontoHovered.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/tonto_hovered.png"
               alt="tonto intro"
             />
             <div className='intro__detail-content-name'>
@@ -364,7 +346,7 @@ export default function Home() {
                   width={40}
                   height={40}
                   alt="x logo"
-                  src={xLogo.src}
+                  src="https://d292ziq7olgvdp.cloudfront.net/x_logo.png"
                 />
               </a>
             </div>
@@ -376,7 +358,7 @@ export default function Home() {
               priority={false}
               width={1000}
               height={1000}
-              src={mochaHovered.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/mocha_hovered.png"
               alt="mocha intro"
             />
             <div className='intro__detail-content-name'>
@@ -390,7 +372,7 @@ export default function Home() {
                   width={40}
                   height={40}
                   alt="x logo"
-                  src={xLogo.src}
+                  src="https://d292ziq7olgvdp.cloudfront.net/x_logo.png"
                 />
               </a>
             </div>
@@ -402,7 +384,7 @@ export default function Home() {
               priority={false}
               width={1000}
               height={1000}
-              src={shinoHovered.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/shino_hovered.png"
               alt="shino intro"
             />
             <div className='intro__detail-content-name'>
@@ -416,7 +398,7 @@ export default function Home() {
                   width={40}
                   height={40}
                   alt="x logo"
-                  src={xLogo.src}
+                  src="https://d292ziq7olgvdp.cloudfront.net/x_logo.png"
                 />
               </a>
             </div>
@@ -428,7 +410,7 @@ export default function Home() {
               priority={false}
               width={1000}
               height={1000}
-              src={soniaHovered.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/sonia_hovered.png"
               alt="sonia intro"
             />
             <div className='intro__detail-content-name'>
@@ -442,7 +424,7 @@ export default function Home() {
                   width={40}
                   height={40}
                   alt="x logo"
-                  src={xLogo.src}
+                  src="https://d292ziq7olgvdp.cloudfront.net/x_logo.png"
                 />
               </a>
             </div>
@@ -454,7 +436,7 @@ export default function Home() {
               priority={false}
               width={1000}
               height={1000}
-              src={mitoiHovered.src}
+              src="https://d292ziq7olgvdp.cloudfront.net/mitoi_hovered.png"
               alt="mitoi intro"
             />
             <div className='intro__detail-content-name'>
@@ -468,7 +450,7 @@ export default function Home() {
                   width={40}
                   height={40}
                   alt="x logo"
-                  src={xLogo.src}
+                  src="https://d292ziq7olgvdp.cloudfront.net/x_logo.png"
                 />
               </a>
             </div>

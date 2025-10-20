@@ -1,14 +1,10 @@
 'use client';
 import React from 'react';
 import Image from 'next/image';
-import bgImage from '../../public/images/background.png';
-import memberOne from '../../public/images/boka_asa_member_1.png';
-import memberTwo from '../../public/images/boka_asa_member_2.png';
-import logo from '../../public/images/logo.png';
 import './page.css';
 
 const bgStyle = {
-  backgroundImage: `url(${bgImage.src})`,
+  backgroundImage: `url(https://d292ziq7olgvdp.cloudfront.net/background.png)`,
   backgroundPosition: 'center',
   height: '90vh',
   width: '100%',
@@ -20,7 +16,7 @@ export default function Home() {
       <div className='main__images'>
         <Image
           className='main__images-member-one'
-          src={memberOne.src}
+          src="https://d292ziq7olgvdp.cloudfront.net/boka_asa_member_1.png"
           priority={false}
           alt="member one"
           width={1920}
@@ -28,7 +24,7 @@ export default function Home() {
         />
         <Image
           className='main__images-member-two'
-          src={memberTwo.src}
+          src="https://d292ziq7olgvdp.cloudfront.net/boka_asa_member_2.png"
           priority={false}
           alt="member two"
           width={1298}
@@ -36,7 +32,7 @@ export default function Home() {
         />
       <Image
         className='main__images-logo'
-        src={logo.src}
+        src="https://d292ziq7olgvdp.cloudfront.net/logo.png"
         priority={false}
         alt="logo"
         width={1920}

@@ -1,7 +1,6 @@
 'use client';
 import Link from 'next/link'
 import Image from 'next/image'
-import logo from '../../../public/images/logo.png';
 
 import React, { useEffect } from 'react';
 import './header.css';
@@ -24,7 +23,7 @@ export const Header = () => {
 					<div className="header__menu-item">
 						<Link href={`/`}>
 							<Image
-								src={logo.src}
+          			src="https://d292ziq7olgvdp.cloudfront.net/logo.png"
 								alt="Logo"
 								width={120}
 								height={40}
