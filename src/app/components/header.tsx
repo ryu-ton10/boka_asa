@@ -49,10 +49,16 @@ export const Header = () => {
 							}}>
 								<Link href={`/summary`}><p>ボカ朝とは？</p></Link>
 							</div>
-							<div className="header__hamburger-menu-item">
+							<div className="header__hamburger-menu-item" onClick={() => {
+								const toggle = document.getElementById("header__hamburger-toggle") as HTMLInputElement;
+								toggle.checked = false;
+							}}>
 								<Link href={`/intro`}><p>メンバー</p></Link>
 							</div>
-							<div className="header__hamburger-menu-item">
+							<div className="header__hamburger-menu-item" onClick={() => {
+								const toggle = document.getElementById("header__hamburger-toggle") as HTMLInputElement;
+								toggle.checked = false;
+							}}>
 								<Link href={`/archives`}><p>アーカイブ</p></Link>
 							</div>
 							<div className="header__hamburger-menu-item"><p>ギャラリー</p></div>
