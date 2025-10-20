@@ -54,6 +54,24 @@
 	}
 }
 
+@media (min-width: 1200px) {
+	.main__images-logo {
+		width: 50%;
+		top: 30px;
+		height: auto;
+	}
+	.main__images-member-one, .main__images-member-two {
+		width: 40%;
+		height: auto;
+	}
+	.main__images-member-one {
+		margin-right: auto;
+	}
+	.main__images-member-two {
+		margin-left: auto;
+	}
+}
+
 @keyframes fadeLeft {
   from {
     opacity: 0;
