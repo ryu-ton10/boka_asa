@@ -22,6 +22,27 @@ const delaGothicOne = Dela_Gothic_One({
 export const metadata: Metadata = {
   title: "ボカロ曲！朝までそれ正解！",
   description: "ボカロ好きが集う配信企画「ボカロ曲！朝までそれ正解！」の公式サイトです。",
+  keywords: ['VOCALOID', 'ボカロ', 'ボカ朝', 'ボカロ曲！朝までそれ正解！', 'ボカロ曲', 'クイズ', '音楽', '配信', 'YouTube', 'Twitch'],
+  openGraph: {
+    title: "ボカロ曲！朝までそれ正解！",
+    description: "ボカロ好きが集う配信企画「ボカロ曲！朝までそれ正解！」の公式サイトです。",
+    images: [
+      {
+        url: 'https://d292ziq7olgvdp.cloudfront.net/meta-icon.webp',
+        width: 1200,
+        height: 630,
+        alt: 'ボカロ曲！朝までそれ正解！',
+      },
+    ],
+    locale: 'ja_JP',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: "ボカロ曲！朝までそれ正解！",
+    description: "ボカロ好きが集う配信企画「ボカロ曲！朝までそれ正解！」の公式サイトです。",
+    images: ['https://d292ziq7olgvdp.cloudfront.net/meta-icon.webp'],
+  },
 };
 
 export default function RootLayout({
