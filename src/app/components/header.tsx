@@ -61,7 +61,6 @@ export const Header = () => {
 							}}>
 								<Link href={`/archives`}><p>アーカイブ</p></Link>
 							</div>
-							<div className="header__hamburger-menu-item"><p>ギャラリー</p></div>
 						</div>
 					</div>
 				: 
