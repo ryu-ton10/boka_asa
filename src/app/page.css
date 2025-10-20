@@ -1,44 +1,55 @@
-.main {
-	background-image: "./../public/images/all.png";
-}
-
 .main__images {
 	display: grid;
 	place-items: center;
 }
-
-.member-one {
+.main__images-member-one {
 	animation: fadeLeft;
   animation-duration: 2s;
   animation-fill-mode: forwards;
 }
-
-.member-two {
+.main__images-member-two {
 	animation: fadeRight;
   animation-duration: 2s;
   animation-fill-mode: forwards;
 }
-
+.main__images-logo {
+	position: absolute;
+	top: 30px;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	margin: auto;
+	z-index: 10;
+}
 @media (min-width: 280px) {
 	.main__images {
 		height: 100%;
 		align-items: center;
 	}
-	.logo {
+	.main__images-logo {
 		width: 70%;
+		height: auto;
 	}
-  .member-one, .member-two {
-		width: 50%;
+  .main__images-member-one, .main__images-member-two {
+		width: 100%;
 		height: auto;
 	}
 }
 
 @media (min-width: 768px) {
-	.logo {
+	.main__images-logo {
 		width: 50%;
+		height: auto;
 	}
-  .member-one, .member-two {
-		width: 40%;
+	.main__images-member-one, .main__images-member-two {
+		width: 50%;
+		height: auto;
+	}
+	.main__images-member-one {
+		margin-right: auto;
+	}
+	.main__images-member-two {
+		margin-left: auto;
 	}
 }
 
