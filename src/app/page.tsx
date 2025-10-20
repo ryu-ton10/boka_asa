@@ -1,5 +1,5 @@
 'use client';
-import React, { useEffect } from 'react';
+import React from 'react';
 import Image from 'next/image';
 import bgImage from '../../public/images/background.png';
 import memberOne from '../../public/images/boka_asa_member_1.png';
