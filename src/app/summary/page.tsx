@@ -4,6 +4,7 @@ import logo from '../../../public/images/logo.png';
 import summaryAtm from '../../../public/images/summary_atm.png';
 import summaryExampleOne from '../../../public/images/example_1.png';
 import summaryExampleTwo from '../../../public/images/example_2.png';
+import summaryExampleThree from '../../../public/images/example_3.png';
 import kayano from '../../../public/images/kayano_a_master.png';
 import './page.css';
 
@@ -45,6 +46,12 @@ export default function Home() {
           />
           <Image
             src={summaryExampleTwo.src}
+            alt="summary example two"
+            width={1280}
+            height={720}
+          />
+          <Image
+            src={summaryExampleThree.src}
             alt="summary example two"
             width={1280}
             height={720}

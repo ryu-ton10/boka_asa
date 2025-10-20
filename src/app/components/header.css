@@ -15,12 +15,16 @@
 }
 
 .header__menu-item {
-	margin-left: 20px;
 	cursor: pointer;
 	color: black;
 	font-weight: bold;
 }
 
+.header__hamburger {
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+}
 .header__hamburger-menu-icon {
 	cursor: pointer;
 	display: flex;

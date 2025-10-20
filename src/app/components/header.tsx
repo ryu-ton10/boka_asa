@@ -33,7 +33,7 @@ export const Header = () => {
 					</div>
 				</div>
 				{ isHamburgerStyle ? 
-					<div>
+					<div className='header__hamburger'>
 						<input type="checkbox" id="header__hamburger-toggle" hidden />
 
 						<label className="header__hamburger-menu-icon" htmlFor="header__hamburger-toggle">
