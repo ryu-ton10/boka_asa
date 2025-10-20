@@ -66,10 +66,15 @@
 
 @media (min-width: 768px) {
   .intro__icons {
+    padding: 0 200px;
     grid-template-rows: 1fr 1fr;
     grid-template-columns: 1fr 1fr 1fr 1fr;
   }
+  .intro__icons > div {
+    padding: 50px 0;
+  }
   .intro__detail-content {
+    width: 80%;
     grid-template-columns: 3.5fr 2.5fr;
     grid-template-rows: 1fr;
   }
@@ -84,5 +89,17 @@
   }
   .intro__detail-content-name > a {
     margin-left: 0;
+  }
+}
+
+@media (min-width: 1200px) {
+  .intro__detail-content {
+    width: 60%;
+  }
+  .intro__detail-content > img {
+    width: 100%;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
   }
 }
