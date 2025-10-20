@@ -58,6 +58,9 @@
   .intro__detail-content-name > p {
     font-size: 3rem;
   }
+  .intro__detail-content-name > a {
+    margin: 0 auto;
+  }
 }
 
 @media (min-width: 768px) {
@@ -77,5 +80,8 @@
   }
   .intro__detail-content-name > p:nth-child(1) {
     padding-bottom: 20px;
+  }
+  .intro__detail-content-name > a {
+    margin-left: 0;
   }
 }
