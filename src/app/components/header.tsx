@@ -10,14 +10,11 @@ export const Header = () => {
 	const [isHamburgerStyle, setIsHamburgerStyle] = React.useState(false);
 
 	useEffect(() => {
-	  const { innerWidth: width } = window
 		if ( innerWidth < 768 ) {
 			setIsHamburgerStyle(true);
 		} else {
 			setIsHamburgerStyle(false);
 		}
-		const menu = document.getElementById("header__menu");
-		menu!.style = 'opacity: 0';
 	}, [])
 
 	return (
@@ -78,8 +75,4 @@ export const Header = () => {
 			</div>
 		</div>
 	)
-}
-
-const isHamburgerStyle = (innerWidth: number) => {
-	return innerWidth < 768;
 }
