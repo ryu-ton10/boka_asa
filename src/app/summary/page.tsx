@@ -1,11 +1,10 @@
 import Image from 'next/image';
 import bgImage from '../../../public/images/background.png';
-import kayapen from '../../../public/images/kayano_a.png';
 import logo from '../../../public/images/logo.png';
 import summaryAtm from '../../../public/images/summary_atm.png';
 import summaryExampleOne from '../../../public/images/example_1.png';
 import summaryExampleTwo from '../../../public/images/example_2.png';
-import cheerKayano from '../../../public/images/cheer_kayano.png';
+import kayano from '../../../public/images/kayano_a_master.png';
 import './page.css';
 
 const bgStyle = {
@@ -28,7 +27,7 @@ export default function Home() {
         />
         <div className='summary__content'>
           <h1>ボカ朝とは？</h1>
-          <p>お題に沿ったボカロ曲を１曲考案し、誰の回答が一番相応しいかを決める企画である。</p>
+          <p>お題に沿ったボカロ曲を１曲考案し<br />誰の回答が一番相応しいかを決める企画である。</p>
         </div>
         <Image
           className='summary__atm'
@@ -52,14 +51,16 @@ export default function Home() {
           />
         </div>
         <div className='summary__conductor'>
-          <h2>主催</h2>
-          <h3>KayanoA</h3>
           <Image
-            src={cheerKayano.src}
+            src={kayano.src}
             alt="conductor"
             width={1280}
             height={720}
           />
+          <div className='summary__conductor--name'>
+            <h2>主催</h2>
+            <h3>KayanoA</h3>
+          </div>
         </div>
       </div>
     </div>

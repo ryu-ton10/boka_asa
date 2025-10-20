@@ -21,6 +21,7 @@
   width: 90%;
   height: auto;
   margin: 0 auto;
+  padding: 50px 0;
 }
 
 .summary__content {
@@ -30,7 +31,7 @@
 
 .summary__conductor {
   font-size: 1.5rem;
-  padding-top: 30px;
+  padding: 50px 0;
 }
 
 .summary__examples {
@@ -51,7 +52,7 @@
     padding: 10px;
   }
   .summary__content p {
-    font-size: 0.6rem;
+    font-size: 0.8rem;
     padding-bottom: 20px;
   }
   .summary__examples {
@@ -61,7 +62,7 @@
     width: 80%;
   }
   .summary__conductor > img {
-    width: 80%;
+    width: 40%;
     height: auto;
   }
 }
@@ -82,8 +83,19 @@
   .summary__examples > img:nth-child(1), .summary__examples > img:nth-child(2) {
     width: 60%;
   }
+  .summary__conductor {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+  }
   .summary__conductor > img {
-    width: 60%;
+    width: 30%;
     height: auto;
+  }
+  .summary__conductor--name {
+    margin-left: 20px;
+    text-align: left;
   }
 }

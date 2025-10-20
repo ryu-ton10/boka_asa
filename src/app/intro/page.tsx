@@ -72,6 +72,7 @@ export default function Home() {
           {isHoveredKayanoA ? (
             <Image
               style={iconHoveredStyle}
+              priority={false}
               width={150}
               height={150}
               src={kayanoHovered.src}
@@ -80,6 +81,7 @@ export default function Home() {
           ) : (
             <Image
               style={iconNormalStyle}
+              priority={false}
               width={150}
               height={150}
               src={kayanoNormal.src}
@@ -95,6 +97,7 @@ export default function Home() {
           {isHoveredOgami ? (
             <Image
               style={iconHoveredStyle}
+              priority={false}
               width={150}
               height={150}
               src={ogamiHovered.src}
@@ -103,6 +106,7 @@ export default function Home() {
           ) : (
             <Image
               style={iconNormalStyle}
+              priority={false}
               width={150}
               height={150}
               src={ogamiNormal.src}
@@ -118,6 +122,7 @@ export default function Home() {
           {isHoveredMoja ? (
             <Image
               style={iconHoveredStyle}
+              priority={false}
               width={150}
               height={150}
               src={mojaHovered.src}
@@ -126,6 +131,7 @@ export default function Home() {
           ) : (
             <Image
               style={iconNormalStyle}
+              priority={false}
               width={150}
               height={150}
               src={mojaNormal.src}
@@ -141,6 +147,7 @@ export default function Home() {
           {isHoveredTonto ? (
             <Image
               style={iconHoveredStyle}
+              priority={false}
               width={150}
               height={150}
               src={tontoHovered.src}
@@ -149,6 +156,7 @@ export default function Home() {
           ) : (
             <Image
               style={iconNormalStyle}
+              priority={false}
               width={150}
               height={150}
               src={tontoNormal.src}
@@ -164,6 +172,7 @@ export default function Home() {
           {isHoveredMocha ? (
             <Image
               style={iconHoveredStyle}
+              priority={false}
               width={150}
               height={150}
               src={mochaHovered.src}
@@ -172,6 +181,7 @@ export default function Home() {
           ) : (
             <Image
               style={iconNormalStyle}
+              priority={false}
               width={150}
               height={150}
               src={mochaNormal.src}
@@ -187,6 +197,7 @@ export default function Home() {
           {isHoveredShino ? (
             <Image
               style={iconHoveredStyle}
+              priority={false}
               width={150}
               height={150}
               src={shinoHovered.src}
@@ -195,6 +206,7 @@ export default function Home() {
           ) : (
             <Image
               style={iconNormalStyle}
+              priority={false}
               width={150}
               height={150}
               src={shinoNormal.src}
@@ -210,6 +222,7 @@ export default function Home() {
           {isHoveredSonia ? (
             <Image
               style={iconHoveredStyle}
+              priority={false}
               width={150}
               height={150}
               src={soniaHovered.src}
@@ -218,6 +231,7 @@ export default function Home() {
           ) : (
             <Image
               style={iconNormalStyle}
+              priority={false}
               width={150}
               height={150}
               src={soniaNormal.src}
@@ -233,6 +247,7 @@ export default function Home() {
           {isHoveredMitoi ? (
             <Image
               style={iconHoveredStyle}
+              priority={false}
               width={150}
               height={150}
               src={mitoiHovered.src}
@@ -241,6 +256,7 @@ export default function Home() {
           ) : (
             <Image
               style={iconNormalStyle}
+              priority={false}
               width={150}
               height={150}
               src={mitoiNormal.src}
@@ -253,6 +269,7 @@ export default function Home() {
         {selectedIcon === 'kayanoA' &&
           <div className='intro__detail-content'>
             <Image
+              priority={false}
               width={1000}
               height={1000}
               src={kayanoHovered.src}
@@ -278,6 +295,7 @@ export default function Home() {
         {selectedIcon === 'ogami' &&
           <div className='intro__detail-content'>
             <Image
+              priority={false}
               width={1000}
               height={1000}
               src={ogamiHovered.src}
@@ -303,6 +321,7 @@ export default function Home() {
         {selectedIcon === 'moja' &&
           <div className='intro__detail-content'>
             <Image
+              priority={false}
               width={1000}
               height={1000}
               src={mojaHovered.src}
@@ -328,6 +347,7 @@ export default function Home() {
         {selectedIcon === 'tonto' &&
           <div className='intro__detail-content'>
             <Image
+              priority={false}
               width={1000}
               height={1000}
               src={tontoHovered.src}
@@ -353,6 +373,7 @@ export default function Home() {
         {selectedIcon === 'mocha' &&
           <div className='intro__detail-content'>
             <Image
+              priority={false}
               width={1000}
               height={1000}
               src={mochaHovered.src}
@@ -378,6 +399,7 @@ export default function Home() {
         {selectedIcon === 'shino' &&
           <div className='intro__detail-content'>
             <Image
+              priority={false}
               width={1000}
               height={1000}
               src={shinoHovered.src}
@@ -403,6 +425,7 @@ export default function Home() {
         {selectedIcon === 'sonia' &&
           <div className='intro__detail-content'>
             <Image
+              priority={false}
               width={1000}
               height={1000}
               src={soniaHovered.src}
@@ -428,6 +451,7 @@ export default function Home() {
         {selectedIcon === 'mitoi' &&
           <div className='intro__detail-content'>
             <Image
+              priority={false}
               width={1000}
               height={1000}
               src={mitoiHovered.src}

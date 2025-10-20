@@ -21,6 +21,7 @@ export default function Home() {
         <Image
           className='main__images-member-one'
           src={memberOne.src}
+          priority={false}
           alt="member one"
           width={1920}
           height={1080}
@@ -28,6 +29,7 @@ export default function Home() {
         <Image
           className='main__images-member-two'
           src={memberTwo.src}
+          priority={false}
           alt="member two"
           width={1298}
           height={468}
@@ -35,6 +37,7 @@ export default function Home() {
       <Image
         className='main__images-logo'
         src={logo.src}
+        priority={false}
         alt="logo"
         width={1920}
         height={1080}
