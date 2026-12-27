@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     description: "ボカロ好きが集う配信企画「ボカロ曲！朝までそれ正解！」の公式サイトです。",
     images: [
       {
-        url: 'https://d292ziq7olgvdp.cloudfront.net/meta-icon.webp',
+        url: '/meta-icon.webp',
         width: 1200,
         height: 630,
         alt: 'ボカロ曲！朝までそれ正解！',
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: "ボカロ曲！朝までそれ正解！",
     description: "ボカロ好きが集う配信企画「ボカロ曲！朝までそれ正解！」の公式サイトです。",
-    images: ['https://d292ziq7olgvdp.cloudfront.net/meta-icon.webp'],
+    images: ['/meta-icon.webp'],
   },
 };
 

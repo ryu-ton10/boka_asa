@@ -4,7 +4,7 @@ import Image from 'next/image';
 import './page.css';
 
 const bgStyle = {
-  backgroundImage: `url(https://d292ziq7olgvdp.cloudfront.net/background.png)`,
+  backgroundImage: `url(/background.png)`,
   backgroundPosition: 'center',
   height: '90vh',
   width: '100%',
@@ -16,21 +16,21 @@ export default function Home() {
       <div className='main__images'>
         <Image
           className='main__images-member-one'
-          src="https://d292ziq7olgvdp.cloudfront.net/boka_asa_member_1.png"
+          src="/boka_asa_member_1.png"
           alt="member one"
           width={1920}
           height={1080}
         />
         <Image
           className='main__images-member-two'
-          src="https://d292ziq7olgvdp.cloudfront.net/boka_asa_member_2.png"
+          src="/boka_asa_member_2.png"
           alt="member two"
           width={1298}
           height={468}
         />
       <Image
         className='main__images-logo'
-        src="https://d292ziq7olgvdp.cloudfront.net/logo.png"
+        src="/logo.png"
         alt="logo"
         width={1920}
         height={1080}

@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import './page.css';
 
 const bgStyle = {
-  backgroundImage: `url(https://d292ziq7olgvdp.cloudfront.net/background.png)`,
+  backgroundImage: `url(/background.png)`,
   backgroundPosition: 'center',
   width: '100vw',
   height: 'auto'

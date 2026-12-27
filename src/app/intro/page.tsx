@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 import './page.css';
 
 const bgStyle = {
-  backgroundImage: `url(https://d292ziq7olgvdp.cloudfront.net/background.png)`,
+  backgroundImage: `url(/background.png)`,
   backgroundPosition: 'center',
   width: '100vw',
   height: 'auto'
@@ -56,7 +56,7 @@ export default function Home() {
               style={iconHoveredStyle}
               width={150}
               height={150}
-              src="https://d292ziq7olgvdp.cloudfront.net/kayano_hovered.png"
+              src="/kayano_hovered.png"
               alt="kayanoa"
             />
           ) : (
@@ -64,7 +64,7 @@ export default function Home() {
               style={iconNormalStyle}
               width={150}
               height={150}
-              src="https://d292ziq7olgvdp.cloudfront.net/kayano_normal.png"
+              src="/kayano_normal.png"
               alt="kayanoa"
             />
           )}
@@ -79,7 +79,7 @@ export default function Home() {
               style={iconHoveredStyle}
               width={150}
               height={150}
-              src="https://d292ziq7olgvdp.cloudfront.net/ogami_hovered.png"
+              src="/ogami_hovered.png"
               alt="ogami"
             />
           ) : (
@@ -87,7 +87,7 @@ export default function Home() {
               style={iconNormalStyle}
               width={150}
               height={150}
-              src="https://d292ziq7olgvdp.cloudfront.net/ogami_normal.png"
+              src="/ogami_normal.png"
               alt="ogami"
             />
           )}
@@ -102,7 +102,7 @@ export default function Home() {
               style={iconHoveredStyle}
               width={150}
               height={150}
-              src="https://d292ziq7olgvdp.cloudfront.net/moja_hovered.png"
+              src="/moja_hovered.png"
               alt="moja"
             />
           ) : (
@@ -110,7 +110,7 @@ export default function Home() {
               style={iconNormalStyle}
               width={150}
               height={150}
-              src="https://d292ziq7olgvdp.cloudfront.net/moja_normal.png"
+              src="/moja_normal.png"
               alt="moja"
             />
           )}
@@ -125,7 +125,7 @@ export default function Home() {
               style={iconHoveredStyle}
               width={150}
               height={150}
-              src="https://d292ziq7olgvdp.cloudfront.net/tonto_hovered.png"
+              src="/tonto_hovered.png"
               alt="tonto"
             />
           ) : (
@@ -133,7 +133,7 @@ export default function Home() {
               style={iconNormalStyle}
               width={150}
               height={150}
-              src="https://d292ziq7olgvdp.cloudfront.net/tonto_normal.png"
+              src="/tonto_normal.png"
               alt="tonto"
             />
           )}
@@ -148,7 +148,7 @@ export default function Home() {
               style={iconHoveredStyle}
               width={150}
               height={150}
-              src="https://d292ziq7olgvdp.cloudfront.net/mocha_hovered.png"
+              src="/mocha_hovered.png"
               alt="mocha"
             />
           ) : (
@@ -156,7 +156,7 @@ export default function Home() {
               style={iconNormalStyle}
               width={150}
               height={150}
-              src="https://d292ziq7olgvdp.cloudfront.net/mocha_normal.png"
+              src="/mocha_normal.png"
               alt="mocha"
             />
           )}
@@ -171,7 +171,7 @@ export default function Home() {
               style={iconHoveredStyle}
               width={150}
               height={150}
-              src="https://d292ziq7olgvdp.cloudfront.net/shino_hovered.png"
+              src="/shino_hovered.png"
               alt="shino"
             />
           ) : (
@@ -179,7 +179,7 @@ export default function Home() {
               style={iconNormalStyle}
               width={150}
               height={150}
-              src="https://d292ziq7olgvdp.cloudfront.net/shino_normal.png"
+              src="/shino_normal.png"
               alt="shino"
             />
           )}
@@ -194,7 +194,7 @@ export default function Home() {
               style={iconHoveredStyle}
               width={150}
               height={150}
-              src="https://d292ziq7olgvdp.cloudfront.net/sonia_hovered.png"
+              src="/sonia_hovered.png"
               alt="sonia"
             />
           ) : (
@@ -202,7 +202,7 @@ export default function Home() {
               style={iconNormalStyle}
               width={150}
               height={150}
-              src="https://d292ziq7olgvdp.cloudfront.net/sonia_normal.png"
+              src="/sonia_normal.png"
               alt="sonia"
             />
           )}
@@ -217,7 +217,7 @@ export default function Home() {
               style={iconHoveredStyle}
               width={150}
               height={150}
-              src="https://d292ziq7olgvdp.cloudfront.net/mitoi_hovered.png"
+              src="/mitoi_hovered.png"
               alt="mitoi"
             />
           ) : (
@@ -225,7 +225,7 @@ export default function Home() {
               style={iconNormalStyle}
               width={150}
               height={150}
-              src="https://d292ziq7olgvdp.cloudfront.net/mitoi_normal.png"
+              src="/mitoi_normal.png"
               alt="mitoi"
             />
           )}
@@ -237,7 +237,7 @@ export default function Home() {
             <Image
               width={1000}
               height={1000}
-              src="https://d292ziq7olgvdp.cloudfront.net/kayano_hovered.png"
+              src="/kayano_hovered.png"
               alt="kayanoa intro"
             />
             <div className='intro__detail-content-name'>
@@ -251,7 +251,7 @@ export default function Home() {
                   width={40}
                   height={40}
                   alt="x logo"
-                  src="https://d292ziq7olgvdp.cloudfront.net/x_logo.png"
+                  src="/x_logo.png"
                 />
               </a>
             </div>
@@ -262,7 +262,7 @@ export default function Home() {
             <Image
               width={1000}
               height={1000}
-              src="https://d292ziq7olgvdp.cloudfront.net/ogami_hovered.png"
+              src="/ogami_hovered.png"
               alt="ogami intro"
             />
             <div className='intro__detail-content-name'>
@@ -276,7 +276,7 @@ export default function Home() {
                   width={40}
                   height={40}
                   alt="x logo"
-                  src="https://d292ziq7olgvdp.cloudfront.net/x_logo.png"
+                  src="/x_logo.png"
                 />
               </a>
             </div>
@@ -287,7 +287,7 @@ export default function Home() {
             <Image
               width={1000}
               height={1000}
-              src="https://d292ziq7olgvdp.cloudfront.net/moja_hovered.png"
+              src="/moja_hovered.png"
               alt="moja intro"
             />
             <div className='intro__detail-content-name'>
@@ -301,7 +301,7 @@ export default function Home() {
                   width={40}
                   height={40}
                   alt="x logo"
-                  src="https://d292ziq7olgvdp.cloudfront.net/x_logo.png"
+                  src="/x_logo.png"
                 />
               </a>
             </div>
@@ -312,7 +312,7 @@ export default function Home() {
             <Image
               width={1000}
               height={1000}
-              src="https://d292ziq7olgvdp.cloudfront.net/tonto_hovered.png"
+              src="/tonto_hovered.png"
               alt="tonto intro"
             />
             <div className='intro__detail-content-name'>
@@ -326,7 +326,7 @@ export default function Home() {
                   width={40}
                   height={40}
                   alt="x logo"
-                  src="https://d292ziq7olgvdp.cloudfront.net/x_logo.png"
+                  src="/x_logo.png"
                 />
               </a>
             </div>
@@ -337,7 +337,7 @@ export default function Home() {
             <Image
               width={1000}
               height={1000}
-              src="https://d292ziq7olgvdp.cloudfront.net/mocha_hovered.png"
+              src="/mocha_hovered.png"
               alt="mocha intro"
             />
             <div className='intro__detail-content-name'>
@@ -351,7 +351,7 @@ export default function Home() {
                   width={40}
                   height={40}
                   alt="x logo"
-                  src="https://d292ziq7olgvdp.cloudfront.net/x_logo.png"
+                  src="/x_logo.png"
                 />
               </a>
             </div>
@@ -362,7 +362,7 @@ export default function Home() {
             <Image
               width={1000}
               height={1000}
-              src="https://d292ziq7olgvdp.cloudfront.net/shino_hovered.png"
+              src="/shino_hovered.png"
               alt="shino intro"
             />
             <div className='intro__detail-content-name'>
@@ -376,7 +376,7 @@ export default function Home() {
                   width={40}
                   height={40}
                   alt="x logo"
-                  src="https://d292ziq7olgvdp.cloudfront.net/x_logo.png"
+                  src="/x_logo.png"
                 />
               </a>
             </div>
@@ -387,7 +387,7 @@ export default function Home() {
             <Image
               width={1000}
               height={1000}
-              src="https://d292ziq7olgvdp.cloudfront.net/sonia_hovered.png"
+              src="/sonia_hovered.png"
               alt="sonia intro"
             />
             <div className='intro__detail-content-name'>
@@ -401,7 +401,7 @@ export default function Home() {
                   width={40}
                   height={40}
                   alt="x logo"
-                  src="https://d292ziq7olgvdp.cloudfront.net/x_logo.png"
+                  src="/x_logo.png"
                 />
               </a>
             </div>
@@ -412,7 +412,7 @@ export default function Home() {
             <Image
               width={1000}
               height={1000}
-              src="https://d292ziq7olgvdp.cloudfront.net/mitoi_hovered.png"
+              src="/mitoi_hovered.png"
               alt="mitoi intro"
             />
             <div className='intro__detail-content-name'>
@@ -426,7 +426,7 @@ export default function Home() {
                   width={40}
                   height={40}
                   alt="x logo"
-                  src="https://d292ziq7olgvdp.cloudfront.net/x_logo.png"
+                  src="/x_logo.png"
                 />
               </a>
             </div>

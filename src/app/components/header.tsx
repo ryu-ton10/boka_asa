@@ -23,7 +23,7 @@ export const Header = () => {
 					<div className="header__menu-item">
 						<Link href={`/`}>
 							<Image
-          			src="https://d292ziq7olgvdp.cloudfront.net/logo.png"
+          			src="/logo.png"
 								alt="Logo"
 								width={120}
 								height={40}
